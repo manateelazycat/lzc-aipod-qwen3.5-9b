@@ -2,7 +2,7 @@ package config
 
 const (
 	PackageID            = "cloud.lazycat.aipod.qwen35-9b-defiant-fable"
-	Version              = "0.2.0"
+	Version              = "0.2.3"
 	PublicServiceName    = "Qwen 3.5 9B"
 	PublicModelID        = "qwen3.5-9b-defiant-fable"
 	DefaultServiceName   = "qwen35-9b-defiant-fable"

@@ -1,5 +1,5 @@
 package: cloud.lazycat.aipod.qwen35-9b-defiant-fable
-version: 0.2.2
+version: 0.2.3
 name: Qwen 3.5 9B
 description: Qwen3.5-9B The Defiant Fable (Uncensored Heretic NEO-IMATRIX-MAX-MTP) 图文多模态大模型，针对 Jetson AGX Thor SM110a 与 AGX Orin 64GB SM87 双平台深度优化
 author: AI Pod
